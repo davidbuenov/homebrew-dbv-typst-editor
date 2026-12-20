@@ -1,8 +1,8 @@
 cask "dbv-typst-editor" do
-  version "0.15.1"
+  version "0.16.0"
 
   on_macos do
-    sha256 "aecb7b4222c0967f5ea3be9f7c7a43b1ad6de7eacccb8562e510872b78438a87"
+    sha256 "0045be95b424f9e0fbd073de2bf1898c7d596b77dc87e15ec74e5d5dab7bee32"
 
     url "https://github.com/davidbuenov/dbv-typst-editor/releases/download/v#{version}/DBV.Typst.Editor_#{version}_universal.dmg"
 
@@ -30,7 +30,7 @@ cask "dbv-typst-editor" do
     # El único AppImage que publica el proyecto es x86_64.
     depends_on arch: :x86_64
 
-    sha256 "8d9ee92bee7a0b88163ec82673e884bc74319ef1d6afc5559b843632eb58da92"
+    sha256 "c94af54d8f084865ac197798723e7b0d039bc650526af66f3c8d13868985f8f3"
 
     url "https://github.com/davidbuenov/dbv-typst-editor/releases/download/v#{version}/DBV.Typst.Editor_#{version}_amd64.AppImage"
 
